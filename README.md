@@ -187,6 +187,12 @@ Used when duplicate ratio is high.
 
 ---
 
+Usage in Lexicon Rephraser
+
+Principium powers the Lexicon Rephraser application (https://arkhipsoft.ru/Lexicon), where it is used for processing and extracting synonyms — along with all associated synonyms — to pick synonyms for every word in an article that requires AI-detection removal.
+
+---
+
 # Licensing
 
 ## Free Usage
@@ -208,11 +214,6 @@ License fee:
 
 **1,000 USD equivalent in USDT per year**
 
-Payment wallet:
-
-USDT (TRC20)
-
-TNSGpeVzNJcEA6MyXP9PmgmFaZk5zaascV
 
 The transaction receipt (payment confirmation) serves as proof of license ownership.
 
