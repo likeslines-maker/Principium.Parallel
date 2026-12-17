@@ -187,9 +187,9 @@ Used when duplicate ratio is high.
 
 ---
 
-Usage in Lexicon Rephraser
+## Usage in Lexicon Rephraser
 
-Principium powers the Lexicon Rephraser application (https://arkhipsoft.ru/Lexicon), where it is used for processing and extracting synonyms — along with all associated synonyms — to pick synonyms for every word in an article that requires AI-detection removal.
+Principium powers the [Lexicon Rephraser](https://arkhipsoft.ru/Lexicon) application, where it is used for processing and extracting synonyms — along with all associated synonyms — to pick synonyms for every word in an article that requires AI-detection removal.
 
 ---
 
